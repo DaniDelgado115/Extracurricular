@@ -142,3 +142,81 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-section {
+  margin-top: 12px;
+}
+.participants-section h5 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #2e3a59;
+}
+.participants-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.participant-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: default;
+  font-size: 14px;
+}
+.participant-badge:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+}
+.participants-empty {
+  color: #666;
+  font-style: italic;
+}
+.participants-count {
+  margin-left: auto;
+  font-size: 13px;
+  color: #1a237e;
+  background: #eef7ff;
+  border: 1px solid #d0e9ff;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+/* New: participant list item and remove button */
+.participant-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #eee;
+}
+.participant-name {
+  font-size: 13px;
+  color: #333;
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.remove-participant {
+  background: #e57373;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.remove-participant:hover {
+  background: #ef5350;
+}
